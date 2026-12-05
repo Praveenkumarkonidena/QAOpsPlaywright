@@ -1,0 +1,11 @@
+{
+    "firstname": "Jennie",
+    "lastname": "White",
+    "totalprice": 2000,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-09-01",
+        "checkout": "2026-09-06"
+    },
+    "additionalneeds": "Dinner"
+}
