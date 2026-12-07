@@ -8,7 +8,8 @@ on:
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: ubuntu-latest
+    # runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
   #  container:
     #  image: mcr.microsoft.com/playwright:v1.49.0-noble
     strategy:
@@ -43,7 +44,8 @@ jobs:
   merge-reports:
     if: ${{ !cancelled() }}
     needs: [test]
-    runs-on: ubuntu-latest
+    # runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
