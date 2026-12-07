@@ -17,7 +17,7 @@ jobs:
       run: npm ci
     - uses: azure/login@v3
       with:
-        creds: ${{ secrets.AZURE_CREDENTIALS }}s
+        creds: ${{ secrets.AZURE_CREDENTIALS }}
     - name: Run Playwright tests
       env: 
         PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
