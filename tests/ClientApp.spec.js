@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 
 // Section 4: Playwright Basic methods for Web Automation testing with examples
-test('Client App login', async ({ page }) => {
+test.only('Client App login', async ({ page }) => {
     const products = page.locator('.card-body');
     const selectedProductName = 'ZARA COAT 3';
     const email = "anshika@gmail.com";

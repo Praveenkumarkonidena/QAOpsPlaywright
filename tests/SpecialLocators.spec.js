@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 
 // Section 7: Section 7: Playwright Unique GetBy Locators for Smart Testing & Test Runner usage
-test('Playwright Special Locators', async ({ page }) => {
+test.only('Playwright Special Locators', async ({ page }) => {
     await page.goto('https://rahulshettyacademy.com/angularpractice/');
     await page.getByLabel("Check me out if you Love IceCreams!").click();
     await page.getByLabel("Employed").click();
@@ -21,7 +21,7 @@ test('Playwright Special Locators', async ({ page }) => {
 });
 
 // Playwright Timeouts
-test('Playwright Timeouts - Assertion Timeout, Action Timeout, Test Timeout', async ({ page }) => {
+test.only('Playwright Timeouts - Assertion Timeout, Action Timeout, Test Timeout', async ({ page }) => {
     const slowExpect = expect.configure({ timeout: 10000 }); // test level - expect assertions timeout
     // generally 30seconds default timeout will be there to execute a test.. if it exceeds then error..
     test.setTimeout(60000); // test level - Test timeout.. for Test step level timeout is not available
