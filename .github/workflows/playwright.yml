@@ -59,7 +59,7 @@ jobs:
         PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
       run: npx playwright test --config=playwright.service.config.js --workers=4
            --shard=${{ matrix.shardIndex }}/${{ matrix.shardTotal }}
-           --reporter=blob
+          #  --reporter=blob
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
