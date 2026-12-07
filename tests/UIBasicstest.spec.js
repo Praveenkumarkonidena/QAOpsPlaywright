@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 
 // Section 3: Getting started with Playwright Automation Core concepts
-test('@smoke Browser Context Playwright test', async ({ browser }) => {
+test.only('@smoke Browser Context Playwright test', async ({ browser }) => {
     // playwright code
     // chrome - plugins/cookies
     const context = await browser.newContext();
@@ -31,7 +31,7 @@ test('@smoke Browser Context Playwright test', async ({ browser }) => {
 );
 
 // Section 5: Handling UI Components(Dropdowns ,Radio Buttons, Childwindows) with Playwright
-test('@smoke UI Controls', async ({ page }) => {
+test.only('@smoke UI Controls', async ({ page }) => {
     await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
     const userName = page.locator('#username');
     const sgnIn = page.locator('#signInBtn');
@@ -64,7 +64,7 @@ test('@smoke UI Controls', async ({ page }) => {
 
 
 
-test('Child Window handles', async ({ browser }) => {
+test.only('Child Window handles', async ({ browser }) => {
     const context = await browser.newContext();
     const page = await context.newPage();
     await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
