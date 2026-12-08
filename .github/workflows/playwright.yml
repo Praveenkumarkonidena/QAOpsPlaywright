@@ -29,6 +29,7 @@
 #         path: playwright-report/
 #         retention-days: 30
 
+# This workflow will run Sharding Playwright tests in parallel using GitHub Actions matrix strategy and will be in git and Azure.
 name: Playwright Tests
 on:
   push:

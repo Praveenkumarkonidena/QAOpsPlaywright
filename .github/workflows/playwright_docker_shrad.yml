@@ -1,3 +1,4 @@
+# This workflow will run Sharding Playwright tests in parallel using GitHub Actions matrix strategy and will be in git.
 name: Playwright Tests
 # on:
 #   push:
